@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ATAvailableDomainNameArrayKey</key>
+	<array>
+		<dict>
+			<key>ATDomainNameStringKey</key>
+			<string>api.anythinktech.com</string>
+			<key>ATDomainNameTypeKey</key>
+			<integer>0</integer>
+		</dict>
+		<dict>
+			<key>ATDomainNameStringKey</key>
+			<string>api.bridgeoos.com</string>
+			<key>ATDomainNameTypeKey</key>
+			<integer>0</integer>
+		</dict>
+	</array>
+	<key>ATDomainNameInitStringKey</key>
+	<string>api.anythinktech.com</string>
+</dict>
+</plist>
